@@ -1,0 +1,2 @@
+En el equipo coincidimos en que las tareas fueron distribuidas adecuadamente, hubo colaboración y comunicación de parte de los diferentes integrantes. Pensamos que un punto a mejorar es realizar meetings con mas frencuencia. 
+https://ideaboardz.com/for/Retro%20ISPC/4599511
