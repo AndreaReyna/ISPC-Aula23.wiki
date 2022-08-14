@@ -1,4 +1,4 @@
-1. A primera impresión diríamos que por lo menos, se ha cometido una infracción al publicar datos privados sin consentimiento, y ni se había comunicado a la Dirección Nacional de Protección de Datos Personales.
+1. A primera impresión diríamos que por lo menos, se ha cometido una infracción al publicar datos privados sin consentimiento, y ni se había comunicado a la Dirección Nacional de Protección de Datos Personales para el registro de la base de datos.
 2. Ley N.º 25.326 sobre protección de datos personales. Código Penal.
 3. Podríamos denunciarlos ante la Dirección Nacional de Protección de Datos Personales, por uso indebido de datos privados, por falta de seguridad en el manejo de los datos privados, por falta de registro de la base de datos.
 4. En primera instancia, la empresa (en este caso el dueño) sería el responsable. En segunda instancia, tanto el programador como el administrador comparten dolo eventual (https://www.pensamientopenal.com.ar/system/files/cpcomentado/cpc40204.pdf)
